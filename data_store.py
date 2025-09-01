@@ -14,16 +14,16 @@ def init_data():
     from models import User
     user1 = User(
         user_id=uuid4(),
-        name="Alice Smith",
-        email="alice@example.com",
-        phone="123-456-7890",
+        name="shreyu",
+        email="shreyu@gmail.com",
+        phone="1234567890",
         wallet_balance=0.0,
     )
     user2 = User(
         user_id=uuid4(),
-        name="Bob Johnson",
-        email="bob@example.com",
-        phone="987-654-3210",
+        name="sam",
+        email="sam@gmail.com",
+        phone="9876543210",
         wallet_balance=0.0,
     )
     users[user1.user_id] = user1
